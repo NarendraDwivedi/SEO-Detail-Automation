@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-28",
+  "urls": [
+    {
+      "url": "https://www.narendradwivedi.org",
+      "mobile": {
+        "performance": 82,
+        "seo": 92,
+        "fcp_ms": 1151,
+        "cls": 0
+      },
+      "desktop": {
+        "performance": 97,
+        "seo": 92,
+        "fcp_ms": 338,
+        "cls": 0.0209
+      }
+    }
+  ]
+}
